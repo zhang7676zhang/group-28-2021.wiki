@@ -110,6 +110,46 @@ Society is simple, people are complicated</p>
 </html>
 
 
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h2 id="persona-template">PERSONA TEMPLATE</h2>
+<p><img src="https://i.loli.net/2021/09/26/w7TaMDHSxziPIyj.jpg" alt="04cd6ae5337adb9e494b627c38f03981.jpeg"></p>
+<hr>
+<p><strong>QUOTATION</strong>:Just do it .<br>
+<strong>NAME</strong>:Rex<br>
+<strong>AGE</strong>：43<br>
+<strong>GENDER</strong>:Male<br>
+<strong>LOCATION</strong>:Boston<br>
+<strong>OCCUPATION</strong>:Accounting<br>
+<strong>JOB TITLE</strong>:Financial manager<br>
+<strong>HIGHEST LEVEL OF EDUCATION</strong>:Doctor<br>
+<strong>ANNUAL INCOME</strong>:10 million dollars</p>
+<hr>
+<hr>
+<p><strong>GOALS AND MOTIVATIONS:</strong><br>
+Arrange money for the company</p>
+<hr>
+<p><strong>CHALLENGES AND OBSTACLES:</strong><br>
+The economic situation is down</p>
+<hr>
+<p><strong>Frustrations:</strong><br>
+Poor performance of the company</p>
+<hr>
+<p><strong>SOURCES OF INFORMATION</strong><br>
+WEBSITES</p>
+</div>
+</body>
+
+</html>
+
 
 ## Resource list
 ![QQ截图20210928150606.png](https://i.loli.net/2021/09/28/UFhb9H7xgaCiMkP.png)
