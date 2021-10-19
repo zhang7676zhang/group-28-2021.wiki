@@ -78,12 +78,12 @@ virgil rex rain leon
   <div class="stackedit__html"><h2 id="persona-template">PERSONA TEMPLATE</h2>
 <p><img src="https://i.loli.net/2021/09/26/yR4QolEZaLj6pfX.jpg" alt="zzpic24149_s.jpg"></p>
 <hr>
-<p><strong>QUOTATION</strong>:Just do it .<br>
+<p><strong>QUOTATION</strong>:Doing nothing is doing ill .<br>
 <strong>NAME</strong>:Wade<br>
 <strong>AGE</strong>：30<br>
 <strong>GENDER</strong>:Male<br>
 <strong>LOCATION</strong>:London<br>
-<strong>OCCUPATION</strong>:Accounting<br>
+<strong>OCCUPATION</strong>:security staff<br>
 <strong>JOB TITLE</strong>:Network security officer<br>
 <strong>HIGHEST LEVEL OF EDUCATION</strong>:manager<br>
 <strong>ANNUAL INCOME</strong>:3w dollars</p>
