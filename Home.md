@@ -2,19 +2,14 @@
 
 ## Introduction
 This is our agile project, our group is 28
-virgil
-rex
-rain
-leon
 
-## Stakeholder register
+### members： 
+virgil rex rain leon
+
   <!DOCTYPE html>
 <html>
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Group 28</title>
   <link rel="stylesheet" href="https://stackedit.io/style.css" />
 </head>
 
@@ -72,14 +67,10 @@ leon
 
 </html>
 
-## Persona
 <!DOCTYPE html>
 <html>
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Welcome file</title>
   <link rel="stylesheet" href="https://stackedit.io/style.css" />
 </head>
 
@@ -101,7 +92,6 @@ leon
 <p><strong>GOALS AND MOTIVATIONS:</strong><br>
 Arrange money for the family</p>
 <ul>
-<li>List item</li>
 </ul>
 <hr>
 <p><strong>CHALLENGES AND OBSTACLES:</strong><br>
@@ -112,7 +102,6 @@ Society is simple, people are complicated</p>
 <hr>
 <p><strong>SOURCES OF INFORMATION</strong></p>
 <ul>
-<li>List item</li>
 </ul>
 <p>WEBSITES</p>
 </div>
