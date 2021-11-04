@@ -32,7 +32,7 @@ virgil rex rain leon
 <tr>
 <td>Rain</td>
 <td>Security Captain</td>
-<td>sponsor</td>
+<td>partner</td>
 <td>L</td>
 <td>L</td>
 <td>patrol company</td>
