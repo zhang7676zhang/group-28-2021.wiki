@@ -86,7 +86,7 @@ virgil rex rain leon
 <strong>OCCUPATION</strong>:security staff<br>
 <strong>JOB TITLE</strong>:security officer<br>
 <strong>HIGHEST LEVEL OF EDUCATION</strong>:high school<br>
-<strong>ANNUAL INCOME</strong>:3 million dollars</p>
+<strong>ANNUAL INCOME</strong>:30 thousand dollars</p>
 <hr>
 <hr>
 <p><strong>GOALS AND MOTIVATIONS:</strong><br>
@@ -131,7 +131,7 @@ Society is simple, people are complicated</p>
 <strong>OCCUPATION</strong>:manager<br>
 <strong>JOB TITLE</strong>:CEO<br>
 <strong>HIGHEST LEVEL OF EDUCATION</strong>:Doctor<br>
-<strong>ANNUAL INCOME</strong>:10 million dollars</p>
+<strong>ANNUAL INCOME</strong>:10 thousand dollars</p>
 <hr>
 <hr>
 <p><strong>GOALS AND MOTIVATIONS:</strong><br>
@@ -174,7 +174,7 @@ newspaper</p>
 <strong>OCCUPATION</strong>:CFO<br>
 <strong>JOB TITLE</strong>:Financial manager<br>
 <strong>HIGHEST LEVEL OF EDUCATION</strong>:college<br>
-<strong>ANNUAL INCOME</strong>:5 million dollars</p>
+<strong>ANNUAL INCOME</strong>:50 thousand dollars</p>
 <hr>
 <hr>
 <p><strong>GOALS AND MOTIVATIONS:</strong><br>
