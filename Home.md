@@ -128,23 +128,23 @@ Society is simple, people are complicated</p>
 <strong>AGE</strong>：43<br>
 <strong>GENDER</strong>:Male<br>
 <strong>LOCATION</strong>:Boston<br>
-<strong>OCCUPATION</strong>:Accounting<br>
-<strong>JOB TITLE</strong>:Financial manager<br>
+<strong>OCCUPATION</strong>:manager<br>
+<strong>JOB TITLE</strong>:CEO<br>
 <strong>HIGHEST LEVEL OF EDUCATION</strong>:Doctor<br>
 <strong>ANNUAL INCOME</strong>:10 million dollars</p>
 <hr>
 <hr>
 <p><strong>GOALS AND MOTIVATIONS:</strong><br>
-Arrange money for the company</p>
+control the company</p>
 <hr>
 <p><strong>CHALLENGES AND OBSTACLES:</strong><br>
-The economic situation is down</p>
+changes happened everyday</p>
 <hr>
 <p><strong>Frustrations:</strong><br>
-Poor performance of the company</p>
+we have a lot of things to do</p>
 <hr>
 <p><strong>SOURCES OF INFORMATION</strong><br>
-WEBSITES</p>
+newspaper</p>
 </div>
 </body>
 
@@ -153,48 +153,6 @@ WEBSITES</p>
 <!DOCTYPE html>
 <html>
 
-<head>
-  <link rel="stylesheet" href="https://stackedit.io/style.css" />
-</head>
-
-<body class="stackedit">
-  <div class="stackedit__html"><h2 id="persona-template">PERSONA TEMPLATE</h2>
-<p><img src="https://i.loli.net/2021/09/26/yR4QolEZaLj6pfX.jpg" alt="zzpic24149_s.jpg"></p>
-<hr>
-<p><strong>QUOTATION</strong>:Doing nothing is doing ill .<br>
-<strong>NAME</strong>:Rain<br>
-<strong>AGE</strong>：30<br>
-<strong>GENDER</strong>:Male<br>
-<strong>LOCATION</strong>:London<br>
-<strong>OCCUPATION</strong>:security staff<br>
-<strong>JOB TITLE</strong>:security officer<br>
-<strong>HIGHEST LEVEL OF EDUCATION</strong>:high school<br>
-<strong>ANNUAL INCOME</strong>:3 million dollars</p>
-<hr>
-<hr>
-<p><strong>GOALS AND MOTIVATIONS:</strong><br>
-Arrange money for the family</p>
-<ul>
-</ul>
-<hr>
-<p><strong>CHALLENGES AND OBSTACLES:</strong><br>
-Too much bad content appears on the Internet</p>
-<hr>
-<p><strong>Frustrations:</strong><br>
-Society is simple, people are complicated</p>
-<hr>
-<p><strong>SOURCES OF INFORMATION</strong></p>
-<ul>
-</ul>
-<p>WEBSITES</p>
-</div>
-</body>
-
-</html>
-
-
-<!DOCTYPE html>
-<html>
 
 <head>
   <meta charset="utf-8">
@@ -204,17 +162,19 @@ Society is simple, people are complicated</p>
 
 <body class="stackedit">
   <div class="stackedit__html"><h2 id="persona-template">PERSONA TEMPLATE</h2>
+
 ![0a2cc830dd68dcfb61420571251ace2.png](https://i.loli.net/2021/11/04/WpkghlCTxJFcHyv.png)
-<hr>
-<p><strong>QUOTATION</strong>:Just do it .<br>
+
+
+<p><strong>QUOTATION</strong>:hard work leads to success.<br>
 <strong>NAME</strong>:Leon<br>
 <strong>AGE</strong>：23<br>
 <strong>GENDER</strong>:Male<br>
 <strong>LOCATION</strong>:Madrid<br>
-<strong>OCCUPATION</strong>:Accounting<br>
+<strong>OCCUPATION</strong>:CFO<br>
 <strong>JOB TITLE</strong>:Financial manager<br>
-<strong>HIGHEST LEVEL OF EDUCATION</strong>:Doctor<br>
-<strong>ANNUAL INCOME</strong>:10 million dollars</p>
+<strong>HIGHEST LEVEL OF EDUCATION</strong>:college<br>
+<strong>ANNUAL INCOME</strong>:5 million dollars</p>
 <hr>
 <hr>
 <p><strong>GOALS AND MOTIVATIONS:</strong><br>
