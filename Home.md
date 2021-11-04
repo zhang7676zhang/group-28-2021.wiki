@@ -79,14 +79,14 @@ virgil rex rain leon
 <p><img src="https://i.loli.net/2021/09/26/yR4QolEZaLj6pfX.jpg" alt="zzpic24149_s.jpg"></p>
 <hr>
 <p><strong>QUOTATION</strong>:Doing nothing is doing ill .<br>
-<strong>NAME</strong>:Wade<br>
+<strong>NAME</strong>:Rain<br>
 <strong>AGE</strong>：30<br>
 <strong>GENDER</strong>:Male<br>
 <strong>LOCATION</strong>:London<br>
 <strong>OCCUPATION</strong>:security staff<br>
-<strong>JOB TITLE</strong>:Network security officer<br>
-<strong>HIGHEST LEVEL OF EDUCATION</strong>:manager<br>
-<strong>ANNUAL INCOME</strong>:3w dollars</p>
+<strong>JOB TITLE</strong>:security officer<br>
+<strong>HIGHEST LEVEL OF EDUCATION</strong>:high school<br>
+<strong>ANNUAL INCOME</strong>:3 million dollars</p>
 <hr>
 <hr>
 <p><strong>GOALS AND MOTIVATIONS:</strong><br>
@@ -150,8 +150,89 @@ WEBSITES</p>
 
 </html>
 
+<!DOCTYPE html>
+<html>
 
-##![微信图片_20211021134813.png](https://i.loli.net/2021/10/21/7PFNVsTeun1pgU6.png)
+<head>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h2 id="persona-template">PERSONA TEMPLATE</h2>
+<p><img src="https://i.loli.net/2021/09/26/yR4QolEZaLj6pfX.jpg" alt="zzpic24149_s.jpg"></p>
+<hr>
+<p><strong>QUOTATION</strong>:Doing nothing is doing ill .<br>
+<strong>NAME</strong>:Rain<br>
+<strong>AGE</strong>：30<br>
+<strong>GENDER</strong>:Male<br>
+<strong>LOCATION</strong>:London<br>
+<strong>OCCUPATION</strong>:security staff<br>
+<strong>JOB TITLE</strong>:security officer<br>
+<strong>HIGHEST LEVEL OF EDUCATION</strong>:high school<br>
+<strong>ANNUAL INCOME</strong>:3 million dollars</p>
+<hr>
+<hr>
+<p><strong>GOALS AND MOTIVATIONS:</strong><br>
+Arrange money for the family</p>
+<ul>
+</ul>
+<hr>
+<p><strong>CHALLENGES AND OBSTACLES:</strong><br>
+Too much bad content appears on the Internet</p>
+<hr>
+<p><strong>Frustrations:</strong><br>
+Society is simple, people are complicated</p>
+<hr>
+<p><strong>SOURCES OF INFORMATION</strong></p>
+<ul>
+</ul>
+<p>WEBSITES</p>
+</div>
+</body>
+
+</html>
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h2 id="persona-template">PERSONA TEMPLATE</h2>
+![0a2cc830dd68dcfb61420571251ace2.png](https://i.loli.net/2021/11/04/WpkghlCTxJFcHyv.png)
+<hr>
+<p><strong>QUOTATION</strong>:Just do it .<br>
+<strong>NAME</strong>:Leon<br>
+<strong>AGE</strong>：23<br>
+<strong>GENDER</strong>:Male<br>
+<strong>LOCATION</strong>:Madrid<br>
+<strong>OCCUPATION</strong>:Accounting<br>
+<strong>JOB TITLE</strong>:Financial manager<br>
+<strong>HIGHEST LEVEL OF EDUCATION</strong>:Doctor<br>
+<strong>ANNUAL INCOME</strong>:10 million dollars</p>
+<hr>
+<hr>
+<p><strong>GOALS AND MOTIVATIONS:</strong><br>
+Arrange money for the company</p>
+<hr>
+<p><strong>CHALLENGES AND OBSTACLES:</strong><br>
+The economic situation is down</p>
+<hr>
+<p><strong>Frustrations:</strong><br>
+Poor performance of the company</p>
+<hr>
+<p><strong>SOURCES OF INFORMATION</strong><br>
+WEBSITES</p>
+</div>
+</body>
+
+
+
 
 ## Resource list
 ![QQ截图20210928150606.png](https://i.loli.net/2021/09/28/UFhb9H7xgaCiMkP.png)
