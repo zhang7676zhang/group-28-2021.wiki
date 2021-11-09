@@ -245,6 +245,151 @@ looking for pictures|Rex|Oct.17 17:30
 check the pictures|virgil|Oct.10 17:30
 finish the webpage beauty|leon|Oct10 19:00
 
+### Iteration2
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>group meeting report</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h1 id="group-meeting-report">Group Meeting Report</h1>
+<h2 id="notice-of-meeting-and-agenda">Notice of Meeting and Agenda</h2>
+<p><strong>Date</strong>: Oct.7<br>
+<strong>Time</strong>: 19:00-20:00<br>
+<strong>Location</strong>: ZYU</p >
+
+<table>
+<thead>
+<tr>
+<th><strong>Sponsor</strong></th>
+<th>Virgil</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Name of Group</strong></td>
+<td><strong>Group 28</strong></td>
+</tr>
+<tr>
+<td><strong>Group Lead</strong></td>
+<td><strong>Rex</strong></td>
+</tr>
+<tr>
+<td><strong>Note taker</strong></td>
+<td><strong>Virgil</strong></td>
+</tr>
+</tbody>
+</table><p><strong>Attendees:</strong> Virgil,Rex,Rain,Leom<br>
+<strong>Absent:</strong> No one<br>
+<strong>Please bring:</strong> Laptop, notebook<br>
+<strong>Agenda items:</strong><br>
+1. Page design issues<br>
+2. Software icon design<br>
+3.Money flow problem</p >
+<h2 id="minutes">Minutes</h2>
+<p><strong>Agenda Item 1:</strong> Page design issues<br>
+<strong>Presenter:</strong> Rex<br>
+<strong>Discussion</strong>: people will always be tired of a lot of text, medium sized images are the most suitable layout.<br>
+<strong>Conclusions:</strong> Put the medium sized images.</p >
+
+<table>
+<thead>
+<tr>
+<th>Action items</th>
+<th>Person responsible</th>
+<th>Deadline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Check the pages’ images</td>
+<td>Virgil</td>
+<td>Oct.17 15:30</td>
+</tr>
+<tr>
+<td>Ensure daily progress</td>
+<td>Rex</td>
+<td>Oct.17 15:30</td>
+</tr>
+<tr>
+<td>Modify background program</td>
+<td>Rain</td>
+<td>Oct.17 15:30</td>
+</tr>
+</tbody>
+</table><hr>
+<p><strong>Agenda Item 2:</strong> Software icon design<br>
+<strong>Presenter:</strong> Leom<br>
+<strong>Discussion:</strong> An attractive and characteristic icon is the first step to software success.<br>
+<table>
+<thead>
+<tr>
+<th>Action items</th>
+<th>Person responsible</th>
+<th>Deadline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Looking for the designer</td>
+<td>Rex</td>
+<td>Oct.19 8:00</td>
+</tr>
+<tr>
+<td>Check the progress</td>
+<td>Leom</td>
+<td>Oct.20 8:00</td>
+</tr>
+<tr>
+<td>Modify background program</td>
+<td>Rain</td>
+<td>Oct.20 8:00</td>
+</tr>
+</tbody>
+</table><hr>
+<p><strong>Agenda Item 3:</strong> Money flow problem<br>
+<strong>Presenter:</strong>Virgil<br>
+<strong>Discussion:</strong> Adequate funding is the key to software development.<br>
+<strong>Conclusions:</strong> Looking for a sponsor.</p >
+
+<table>
+<thead>
+<tr>
+<th>Action items</th>
+<th>Person responsible</th>
+<th>Deadline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Conduct s business invitation</td>
+<td>Virgil</td>
+<td>Oct.19 17:00</td>
+</tr>
+<tr>
+<td>Check the list</td>
+<td>Rex</td>
+<td>Oct.23 17:00</td>
+</tr>
+<tr>
+<td>Make investment promotion documents</td>
+<td>Leom</td>
+<td>Oct24 8:00</td>
+</tr>
+</tbody>
+</table><h2 id="other-information">Other Information</h2>
+<p><strong>Resources:</strong> Nothing<br>
+<strong>Date of next meeting:</strong> Oct.18</p >
+</div>
+</body>
+
+</html>
+
 ## Gantt chart
 ![屏幕截图 2021-10-14 153226.png](https://i.loli.net/2021/10/14/ILP9yx8wkQ7vtWl.png)
 
