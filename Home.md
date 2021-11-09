@@ -537,7 +537,7 @@ finish the webpage beauty|leon|Oct10 19:00
 
 </html>
 
-## Gantt chart
+##[Gantt chart](https://github.com/zhang7676zhang/group-28-2021/blob/master/GROUP%2028----2021.xlsx)
 ![屏幕截图 2021-10-14 153226.png](https://i.loli.net/2021/10/14/ILP9yx8wkQ7vtWl.png)
 
 ## [risk register](https://github.com/zhang7676zhang/group-28-2021/blob/master/risk_register(1).docx)
