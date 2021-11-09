@@ -384,7 +384,7 @@ finish the webpage beauty|leon|Oct10 19:00
 </tbody>
 </table><h2 id="other-information">Other Information</h2>
 <p><strong>Resources:</strong> Nothing<br>
-<strong>Date of next meeting:</strong> Oct.18</p >
+<strong>Date of next meeting:</strong> Oct.25</p >
 </div>
 </body>
 
