@@ -248,6 +248,6 @@ finish the webpage beauty|leon|Oct10 19:00
 ## Gantt chart
 ![屏幕截图 2021-10-14 153226.png](https://i.loli.net/2021/10/14/ILP9yx8wkQ7vtWl.png)
 
-## risk register
+## risk register[risk register](https://github.com/zhang7676zhang/group-28-2021/blob/master/risk_register(1).docx)
 [risk register 2](![屏幕截图 2021-10-26 150330.png](https://i.loli.net/2021/10/26/aczQCKgDqZlSBsh.png))
 [risk register](![屏幕截图 2021-10-26 150400.png](https://i.loli.net/2021/10/26/bXLZT15YaA6fQGc.png))
