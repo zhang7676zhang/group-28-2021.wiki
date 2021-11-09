@@ -35,7 +35,7 @@ virgil rex rain leon
 <td>partner</td>
 <td>L</td>
 <td>L</td>
-<td>patrol company</td>
+<td>Maintain the normal operation of the website and prevent the website from being attacked</td>
 </tr>
 <tr>
 <td>leon</td>
@@ -43,7 +43,7 @@ virgil rex rain leon
 <td>partner</td>
 <td>H</td>
 <td>H</td>
-<td>pay off money</td>
+<td>In charge of the company's financial control, responsible for reviewing the company's daily expenses and website maintenance costs</td>
 </tr>
 <tr>
 <td>Virgil</td>
@@ -51,7 +51,7 @@ virgil rex rain leon
 <td>developer</td>
 <td>H</td>
 <td>L</td>
-<td>development new technology</td>
+<td>Responsible for company technology development, use new technology to make website more advanced</td>
 </tr>
 <tr>
 <td>Rex</td>
@@ -59,7 +59,7 @@ virgil rex rain leon
 <td>sponsor</td>
 <td>H</td>
 <td>H</td>
-<td>manager company activity</td>
+<td>Overall planning of company operation, responsible for the general manager of website operation and maintenance</td>
 </tr>
 </tbody>
 </table></div>
@@ -78,7 +78,7 @@ virgil rex rain leon
   <div class="stackedit__html"><h2 id="persona-template">PERSONA TEMPLATE</h2>
 <p><img src="https://i.loli.net/2021/09/26/yR4QolEZaLj6pfX.jpg" alt="zzpic24149_s.jpg"></p>
 <hr>
-<p><strong>QUOTATION</strong>:Doing nothing is doing ill .<br>
+<p><strong>QUOTATION</strong>:30 thousand dollars.<br>
 <strong>NAME</strong>:Rain<br>
 <strong>AGE</strong>：30<br>
 <strong>GENDER</strong>:Male<br>
@@ -86,6 +86,7 @@ virgil rex rain leon
 <strong>OCCUPATION</strong>:security staff<br>
 <strong>JOB TITLE</strong>:security officer<br>
 <strong>HIGHEST LEVEL OF EDUCATION</strong>:high school<br>
+<strong>USER REQUIREMENT</strong>:Maintain the safety of website operation<br>
 <strong>ANNUAL INCOME</strong>:30 thousand dollars</p>
 <hr>
 <hr>
@@ -123,7 +124,7 @@ Society is simple, people are complicated</p>
   <div class="stackedit__html"><h2 id="persona-template">PERSONA TEMPLATE</h2>
 <p><img src="https://i.loli.net/2021/09/26/w7TaMDHSxziPIyj.jpg" alt="04cd6ae5337adb9e494b627c38f03981.jpeg"></p>
 <hr>
-<p><strong>QUOTATION</strong>:Just do it .<br>
+<p><strong>QUOTATION</strong>:10 thousand dollars .<br>
 <strong>NAME</strong>:Rex<br>
 <strong>AGE</strong>：43<br>
 <strong>GENDER</strong>:Male<br>
@@ -131,6 +132,7 @@ Society is simple, people are complicated</p>
 <strong>OCCUPATION</strong>:manager<br>
 <strong>JOB TITLE</strong>:CEO<br>
 <strong>HIGHEST LEVEL OF EDUCATION</strong>:Doctor<br>
+<strong>USER REQUIREMENT</strong>:Coordinate website operation<br>
 <strong>ANNUAL INCOME</strong>:10 thousand dollars</p>
 <hr>
 <hr>
@@ -166,7 +168,7 @@ newspaper</p>
 ![0a2cc830dd68dcfb61420571251ace2.png](https://i.loli.net/2021/11/04/WpkghlCTxJFcHyv.png)
 
 
-<p><strong>QUOTATION</strong>:hard work leads to success.<br>
+<p><strong>QUOTATION</strong>:50 thousand dollars.<br>
 <strong>NAME</strong>:Leon<br>
 <strong>AGE</strong>：23<br>
 <strong>GENDER</strong>:Male<br>
@@ -174,6 +176,7 @@ newspaper</p>
 <strong>OCCUPATION</strong>:CFO<br>
 <strong>JOB TITLE</strong>:Financial manager<br>
 <strong>HIGHEST LEVEL OF EDUCATION</strong>:college<br>
+<strong>USER REQUIREMENT</strong>:Check website expenses<br>
 <strong>ANNUAL INCOME</strong>:50 thousand dollars</p>
 <hr>
 <hr>
@@ -198,7 +201,7 @@ WEBSITES</p>
 ![QQ截图20210928150606.png](https://i.loli.net/2021/09/28/UFhb9H7xgaCiMkP.png)
 
 
-## Group Meeting Report
+## Group Meeting Report of Iteration 1
 ### Notice of Meeting and Agenda
 **Date**: Sep.28
 **Time**: 19:00-20:00
@@ -245,7 +248,6 @@ looking for pictures|Rex|Oct.17 17:30
 check the pictures|virgil|Oct.10 17:30
 finish the webpage beauty|leon|Oct10 19:00
 
-### Iteration2
 <!DOCTYPE html>
 <html>
 
@@ -256,7 +258,7 @@ finish the webpage beauty|leon|Oct10 19:00
 </head>
 
 <body class="stackedit">
-  <div class="stackedit__html"><h1 id="group-meeting-report">Group Meeting Report</h1>
+  <div class="stackedit__html"><h1 id="group-meeting-report">Group Meeting Report of iteration 2</h1>
 <h2 id="notice-of-meeting-and-agenda">Notice of Meeting and Agenda</h2>
 <p><strong>Date</strong>: Oct.7<br>
 <strong>Time</strong>: 19:00-20:00<br>
@@ -384,6 +386,152 @@ finish the webpage beauty|leon|Oct10 19:00
 </table><h2 id="other-information">Other Information</h2>
 <p><strong>Resources:</strong> Nothing<br>
 <strong>Date of next meeting:</strong> Oct.25</p >
+</div>
+</body>
+
+</html>
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>group meeting report</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h1 id="group-meeting-report">Group Meeting Report iteration 3</h1>
+<h2 id="notice-of-meeting-and-agenda">Notice of Meeting and Agenda</h2>
+<p><strong>Date</strong>: Oct.25<br>
+<strong>Time</strong>: 19:00-20:00<br>
+<strong>Location</strong>: ZYU</p >
+
+<table>
+<thead>
+<tr>
+<th><strong>Sponsor</strong></th>
+<th>Virgil</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Name of Group</strong></td>
+<td><strong>Group 28</strong></td>
+</tr>
+<tr>
+<td><strong>Group Lead</strong></td>
+<td><strong>Rex</strong></td>
+</tr>
+<tr>
+<td><strong>Note taker</strong></td>
+<td><strong>Virgil</strong></td>
+</tr>
+</tbody>
+</table><p><strong>Attendees:</strong> Virgil,Rex,Rain,Leom<br>
+<strong>Absent:</strong> No one<br>
+<strong>Please bring:</strong> Laptop, notebook<br>
+<strong>Agenda items:</strong><br>
+1. Summarize all the questions<br>
+2. Solve all the problems<br>
+3.User interaction feedback</p >
+<h2 id="minutes">Minutes</h2>
+<p><strong>Agenda Item 1:</strong>  Summarize all the questions<br>
+<strong>Presenter:</strong> Rex<br>
+<strong>Discussion</strong>: In the process of using the website, we may encounter some problems, we need to find solutions and summarize them, to improve the user experience<br>
+<strong>Conclusions:</strong> Identify problems and solve them in time</p >
+
+<table>
+<thead>
+<tr>
+<th>Action items</th>
+<th>Person responsible</th>
+<th>Deadline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ask questions</td>
+<td>Virgil</td>
+<td>Oct.25 15:30</td>
+</tr>
+<tr>
+<td>Ensure questions</td>
+<td>Rex</td>
+<td>Oct.25 15:30</td>
+</tr>
+<tr>
+<td>Summary questions</td>
+<td>Rain</td>
+<td>Oct.24 15:30</td>
+</tr>
+</tbody>
+</table><hr>
+<p><strong>Agenda Item 2:</strong>  Solve all the problems<br>
+<strong>Presenter:</strong> Leon<br>
+<strong>Discussion:</strong>Solve known problems and improve user experience<br>
+<strong>Conclusions:</strong> Solving problems leads to progress.</p >
+
+<table>
+<thead>
+<tr>
+<th>Action items</th>
+<th>Person responsible</th>
+<th>Deadline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Looking for the solution</td>
+<td>Rex</td>
+<td>Oct.24 8:00</td>
+</tr>
+<tr>
+<td>Check the solution</td>
+<td>Leom</td>
+<td>Oct.24 8:00</td>
+</tr>
+<tr>
+<td>put into effect</td>
+<td>Rain</td>
+<td>Oct.25 8:00</td>
+</tr>
+</tbody>
+</table><hr>
+<p><strong>Agenda Item 3:</strong> User interaction feedback<br>
+<strong>Presenter:</strong>Virgil<br>
+<strong>Discussion:</strong> Organize user experience and change direction.<br>
+<strong>Conclusions:</strong> Conduct a questionnaire survey.</p >
+
+<table>
+<thead>
+<tr>
+<th>Action items</th>
+<th>Person responsible</th>
+<th>Deadline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Making and editing questionnaires</td>
+<td>Virgil</td>
+<td>Oct.25 17:00</td>
+</tr>
+<tr>
+<td>Diversify the questionnaire</td>
+<td>Rex</td>
+<td>Oct.24 17:00</td>
+</tr>
+<tr>
+<td>Send out questionnaires and collect the results</td>
+<td>Leom</td>
+<td>Oct25 8:00</td>
+</tr>
+</tbody>
+</table><h2 id="other-information">Other Information</h2>
+<p><strong>Resources:</strong> Nothing<br>
+<strong>Date of next meeting:</strong> Oct.30</p >
 </div>
 </body>
 
