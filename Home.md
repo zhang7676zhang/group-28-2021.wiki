@@ -538,7 +538,8 @@ finish the webpage beauty|leon|Oct10 19:00
 </html>
 
 ## [Gantt chart](https://github.com/zhang7676zhang/group-28-2021/blob/master/GROUP%2028----2021.xlsx)
-![屏幕截图 2021-10-14 153226.png](https://i.loli.net/2021/10/14/ILP9yx8wkQ7vtWl.png)
+![fc9ae077b815e8b39f7733d4eabfe04.png](https://i.loli.net/2021/11/11/blcgUDO6F8Nso7v.png)
+![92fbfc203c8e357c966286efac26d65.png](https://i.loli.net/2021/11/11/LwpvKmzoMDYINC3.png)
 
 ## [risk register](https://github.com/zhang7676zhang/group-28-2021/blob/master/risk_register(1).docx)
 ![屏幕截图 2021-10-26 150330.png](https://i.loli.net/2021/10/26/aczQCKgDqZlSBsh.png))
@@ -546,3 +547,4 @@ finish the webpage beauty|leon|Oct10 19:00
 ## UAT
 ![969240c950bfe786f208b77f93e1ff3.png](https://i.loli.net/2021/11/09/Jy1KIzubDYBdW4h.png)
 ![4cbf7e1b9cbe4c581c7b901179628bc.png](https://i.loli.net/2021/11/09/XbfcWpxu5dELKDI.png)
+![b8d94d35011c3ce755bab9f17dce8df.png](https://i.loli.net/2021/11/11/b1IZOA8qyBleT9G.png)
